@@ -1,0 +1,53 @@
+{
+    "settings":  {
+                     "url":  "http://127.0.0.1:8000/chat",
+                     "pid":  null,
+                     "repetitions":  4,
+                     "max_tokens":  128,
+                     "timeout":  120.0,
+                     "pause":  0.0,
+                     "concurrency":  2,
+                     "suite":  "short",
+                     "warmup_rounds":  1,
+                     "seed":  42,
+                     "cache_prompt":  false,
+                     "run_notes":  "",
+                     "output":  "results/short_c2_repeat.csv",
+                     "run_id":  "9f8a69b36a99"
+                 },
+    "wall_seconds":  30.459190599998692,
+    "measured_requests":  20,
+    "successful_streams":  20,
+    "failed_requests":  0,
+    "peak_client_inflight":  2,
+    "successful_requests_per_second":  0.6566162660934548,
+    "successful_output_tokens":  632,
+    "successful_output_tokens_per_second":  20.749074008553173,
+    "run_memory":  {
+                       "memory_samples":  146,
+                       "model_rss_start_mb":  1657.09765625,
+                       "model_rss_peak_mb":  1695.734375,
+                       "system_memory_peak_percent":  92.3,
+                       "system_available_min_mb":  1235.29296875,
+                       "swap_used_start_mb":  1984.171875,
+                       "swap_used_peak_mb":  1984.171875
+                   },
+    "notes":  [
+                  "Success denotes stream success, not business correctness.",
+                  "Memory fields ending in _mb use MiB. Concurrent memory peaks must not be summed.",
+                  "Warm-up is excluded; it does not guarantee identical cache state across slots.",
+                  "HTTPX timeouts are per operation, not a total request deadline.",
+                  "CSV rows are in completion order; request_id identifies submitted jobs.",
+                  "Client overlap is not proof of simultaneous server generation."
+              ],
+    "time_to_first_answer_text_ms":  {
+                                         "median":  1545.9378999948967,
+                                         "p95":  1843.3100199777982
+                                     },
+    "total_latency_ms":  {
+                             "median":  3088.8965999911306,
+                             "p95":  3271.5126849827357
+                         },
+    "json_checks":  20,
+    "json_checks_passed":  20
+}

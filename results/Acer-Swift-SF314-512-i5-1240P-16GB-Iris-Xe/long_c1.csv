@@ -1,0 +1,413 @@
+﻿"run_id","request_id","suite","concurrency","seed","cache_prompt","max_tokens","temperature","request_started_monotonic_s","request_ended_monotonic_s","prompt_tokens","cached_prompt_tokens","server_processed_prompt_tokens","server_prompt_ms","server_generation_ms","response_model","started_at_utc","prompt_id","repetition","status","http_status","time_to_first_answer_text_ms","total_latency_ms","completion_tokens","completion_tokens_source","server_generation_tokens_per_second","finish_reason","stream_done_received","model_server_pid","memory_samples","model_rss_start_mb","model_rss_peak_mb","system_memory_peak_percent","system_available_min_mb","swap_used_start_mb","swap_used_peak_mb","quality_check","quality_pass","manual_quality_pass","manual_quality_notes","answer","prompt","error"
+"6291337a70f1","1","long","1","42","False","128","0.0","181835.3036477","181838.1906091","462","0","462","1648.527","1228.418","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:06.355285+00:00","long_payment_1","1","success","200","1657.6499000075273","2886.9614000141155","37","usage.completion_tokens","29.305985421900363","stop","True","","15","1592.9765625","1592.9765625","93.0","1125.578125","1778.984375","1778.984375","exact_json_match","False","","","```json
+{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"6291337a70f1","2","long","1","42","False","128","0.0","181838.1997713","181841.0439386","461","0","461","1682.809","1131.47","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:09.244943+00:00","long_payment_2","1","success","200","1712.2864000266418","2844.1673000052106","31","usage.completion_tokens","26.51418066762707","stop","True","","15","1592.9765625","1592.9765625","93.4","1062.890625","1778.984375","1778.984375","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"6291337a70f1","3","long","1","42","False","128","0.0","181841.0496022","181843.9780218","462","0","462","1628.396","1282.337","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:12.098476+00:00","long_payment_3","1","success","200","1645.3850000107195","2928.4196000080556","37","usage.completion_tokens","28.073743485526816","stop","True","","16","1592.9765625","1592.9765625","94.8","838.00390625","1778.984375","1778.984375","exact_json_match","False","","","```json
+{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"6291337a70f1","4","long","1","42","False","128","0.0","181843.9806619","181847.1162255","461","0","461","1762.312","1354.824","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:15.033067+00:00","long_payment_4","1","success","200","1779.527100006817","3135.5636000225786","36","usage.completion_tokens","25.83361381256901","stop","True","","17","1560.9609375","1560.9609375","94.9","823.171875","1777.38671875","1777.38671875","exact_json_match","False","","","```json
+{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"6291337a70f1","5","long","1","42","False","128","0.0","181847.119855","181850.1510738","462","0","462","1772.85","1232.054","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:18.170939+00:00","long_payment_5","1","success","200","1796.8679000041448","3031.2187999952585","37","usage.completion_tokens","29.21949849600748","stop","True","","16","1560.9609375","1560.9609375","95.0","811.91015625","1770.76171875","1770.76171875","exact_json_match","False","","","```json
+{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
+"6291337a70f1","6","long","1","42","False","128","0.0","181850.1582216","181853.102185","462","0","462","1657.843","1256.772","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:21.206080+00:00","long_payment_1","2","success","200","1686.2889000040013","2943.963400000939","37","usage.completion_tokens","28.64481385645129","stop","True","","16","1560.9609375","1560.9765625","94.9","816.2578125","1770.76171875","1770.76171875","exact_json_match","False","","","```json
+{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"6291337a70f1","7","long","1","42","False","128","0.0","181853.106308","181856.6718468","461","0","461","2520.978","1023.901","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:24.157252+00:00","long_payment_2","2","success","200","2540.9054000047036","3565.5388000013772","31","usage.completion_tokens","29.29970768658298","stop","True","","18","1560.9765625","1560.9765625","96.7","531.89453125","1770.76171875","1770.76171875","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"6291337a70f1","8","long","1","42","False","128","0.0","181856.6807159","181859.8260453","462","0","462","1786.389","1333.746","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:27.726414+00:00","long_payment_3","2","success","200","1810.9541999874637","3145.3293999948073","37","usage.completion_tokens","26.991646085536523","stop","True","","17","1519.3828125","1519.3828125","96.6","552.828125","1731.34375","1731.34375","exact_json_match","False","","","```json
+{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"6291337a70f1","9","long","1","42","False","128","0.0","181859.8289703","181862.7990342","461","0","461","1699.188","1253.209","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:30.880993+00:00","long_payment_4","2","success","200","1715.7632999878842","2970.063899992965","36","usage.completion_tokens","27.92830246191976","stop","True","","16","1519.3828125","1519.3828125","95.6","700.62109375","1731.21875","1731.21875","exact_json_match","False","","","```json
+{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"6291337a70f1","10","long","1","42","False","128","0.0","181862.8019798","181865.7651069","462","0","462","1616.799","1321.87","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:33.853743+00:00","long_payment_5","2","success","200","1640.9877000260167","2963.1271000253037","37","usage.completion_tokens","27.234145566508055","stop","True","","16","1519.3828125","1519.3828125","95.6","705.26171875","1731.21875","1731.21875","exact_json_match","False","","","```json
+{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
+"6291337a70f1","11","long","1","42","False","128","0.0","181865.767495","181868.9049413","462","0","462","1760.654","1349.367","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:36.819752+00:00","long_payment_1","3","success","200","1788.064199994551","3137.446299981093","37","usage.completion_tokens","26.679176235968423","stop","True","","16","1519.3828125","1519.3828125","95.5","718.71875","1731.21875","1731.21875","exact_json_match","False","","","```json
+{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"6291337a70f1","12","long","1","42","False","128","0.0","181868.9135286","181871.64274","461","0","461","1685.666","1033.375","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:39.958865+00:00","long_payment_2","3","success","200","1695.5443999904674","2729.211400001077","31","usage.completion_tokens","29.03108745615096","stop","True","","14","1519.3828125","1519.3828125","95.6","711.57421875","1731.21875","1731.21875","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"6291337a70f1","13","long","1","42","False","128","0.0","181871.6445868","181874.457121","462","0","462","1591.717","1211.122","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:42.697193+00:00","long_payment_3","3","success","200","1601.1679000221193","2812.534200027585","37","usage.completion_tokens","29.72450339437315","stop","True","","15","1519.3828125","1519.3828125","95.6","700.0","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"6291337a70f1","14","long","1","42","False","128","0.0","181874.4623275","181877.3875636","461","0","461","1641.679","1273.358","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:45.511155+00:00","long_payment_4","3","success","200","1651.3926000043284","2925.2361000108067","36","usage.completion_tokens","27.4863785361226","stop","True","","15","1519.3828125","1519.3828125","95.7","688.26953125","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"6291337a70f1","15","long","1","42","False","128","0.0","181877.3894264","181880.5889811","462","0","462","1749.179","1418.41","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:48.441894+00:00","long_payment_5","3","success","200","1778.9133999904152","3199.554699996952","37","usage.completion_tokens","25.380531722139576","stop","True","","17","1519.3828125","1519.3828125","95.7","688.28515625","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
+"6291337a70f1","16","long","1","42","False","128","0.0","181880.6126299","181883.726513","462","0","462","1816.488","1281.788","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:51.643320+00:00","long_payment_1","4","success","200","1829.8271000094246","3113.8831000134815","37","usage.completion_tokens","28.085767693253484","stop","True","","16","1519.3828125","1519.3828125","95.7","697.140625","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"6291337a70f1","17","long","1","42","False","128","0.0","181883.7314689","181886.6190003","461","0","461","1828.308","1008.579","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:54.782672+00:00","long_payment_2","4","success","200","1878.6376000207383","2887.531400017906","31","usage.completion_tokens","29.744819196116516","stop","True","","15","735.97265625","735.97265625","95.5","723.6484375","1707.59375","1707.59375","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"6291337a70f1","18","long","1","42","False","128","0.0","181886.6297349","181889.6215283","462","0","462","1678.286","1303.427","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:45:57.673038+00:00","long_payment_3","4","success","200","1688.0949000187684","2991.7933999968227","37","usage.completion_tokens","27.619498445252404","stop","True","","16","735.97265625","735.97265625","95.5","723.8671875","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"6291337a70f1","19","long","1","42","False","128","0.0","181889.6419109","181892.6720818","461","0","461","1676.413","1342.266","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:46:00.675704+00:00","long_payment_4","4","success","200","1687.1831999742426","3030.1708999904804","36","usage.completion_tokens","26.075308470899213","stop","True","","16","735.97265625","735.97265625","95.6","702.734375","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"6291337a70f1","20","long","1","42","False","128","0.0","181892.6734475","181895.6859043","462","0","462","1686.168","1294.396","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:46:03.726295+00:00","long_payment_5","4","success","200","1717.7799999772105","3012.4567999737337","37","usage.completion_tokens","27.812199666871653","stop","True","","16","735.97265625","735.97265625","95.6","702.75390625","1707.59375","1707.59375","exact_json_match","False","","","```json
+{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}
+```","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+Customer: I am reviewing a fictional service request. Agent: No payment has been submitted and no account accessed. Customer: These notes are not payment authorization.
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""

@@ -1,0 +1,141 @@
+﻿"run_id","request_id","suite","concurrency","seed","cache_prompt","max_tokens","temperature","request_started_monotonic_s","request_ended_monotonic_s","prompt_tokens","cached_prompt_tokens","server_processed_prompt_tokens","server_prompt_ms","server_generation_ms","response_model","started_at_utc","prompt_id","repetition","status","http_status","time_to_first_answer_text_ms","total_latency_ms","completion_tokens","completion_tokens_source","server_generation_tokens_per_second","finish_reason","stream_done_received","model_server_pid","memory_samples","model_rss_start_mb","model_rss_peak_mb","system_memory_peak_percent","system_available_min_mb","swap_used_start_mb","swap_used_peak_mb","quality_check","quality_pass","manual_quality_pass","manual_quality_notes","answer","prompt","error"
+"0378789aa838","1","short","1","42","False","128","0.0","181518.7747388","181520.5622822","78","0","78","601.271","1049.297","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:39:49.826932+00:00","short_payment_1","1","success","200","737.9586999886669","1787.5433999870438","32","usage.completion_tokens","29.543589660506036","stop","True","","10","4301.9765625","4301.9765625","90.1","1596.765625","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"0378789aa838","2","short","1","42","False","128","0.0","181520.5647155","181522.3514585","77","0","77","600.615","1016.34","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:39:51.616576+00:00","short_payment_2","1","success","200","770.3844000061508","1786.7430000042077","31","usage.completion_tokens","29.517681090973493","stop","True","","10","4301.9765625","4302.0","90.0","1613.76953125","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"0378789aa838","3","short","1","42","False","128","0.0","181522.3533605","181524.1308177","78","0","78","612.409","1039.753","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:39:53.405105+00:00","short_payment_3","1","success","200","737.3150999774225","1777.4571999907494","32","usage.completion_tokens","29.814773316354945","stop","True","","10","4302.0","4302.0","90.0","1614.83203125","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"0378789aa838","4","short","1","42","False","128","0.0","181524.1327074","181525.8632663","77","0","77","599.284","1005.825","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:39:55.184603+00:00","short_payment_4","1","success","200","724.4740000169259","1730.5589000170585","31","usage.completion_tokens","29.826262023711877","stop","True","","10","4301.9765625","4302.0","90.1","1598.4453125","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"0378789aa838","5","short","1","42","False","128","0.0","181525.8767043","181527.6050482","78","0","78","589.499","1009.677","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:39:56.917558+00:00","short_payment_5","1","success","200","717.7088000171352","1728.3439000020735","32","usage.completion_tokens","30.702888151359296","stop","True","","10","4302.0","4302.0","90.0","1609.17578125","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
+"0378789aa838","6","short","1","42","False","128","0.0","181527.6076782","181529.3397069","78","0","78","610.056","1009.378","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:39:58.659044+00:00","short_payment_1","2","success","200","722.3282000049949","1732.028700003866","32","usage.completion_tokens","30.71198302320835","stop","True","","10","4301.9765625","4301.9765625","90.0","1604.69921875","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"0378789aa838","7","short","1","42","False","128","0.0","181529.3461791","181531.0704517","77","0","77","596.503","1009.473","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:00.393983+00:00","short_payment_2","2","success","200","714.4916000252124","1724.27260002587","31","usage.completion_tokens","29.71847686862353","stop","True","","10","4301.9765625","4302.0","90.0","1603.640625","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"0378789aa838","8","short","1","42","False","128","0.0","181531.0725531","181532.8484083","78","0","78","611.934","1041.508","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:02.124951+00:00","short_payment_3","2","success","200","734.0421999979299","1775.855199986836","32","usage.completion_tokens","29.764533733778325","stop","True","","10","4302.0","4302.0","90.0","1602.46875","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"0378789aa838","9","short","1","42","False","128","0.0","181532.8514087","181534.8333814","77","0","77","760.646","1094.933","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:03.902637+00:00","short_payment_4","2","success","200","886.7803000030108","1981.972700014012","31","usage.completion_tokens","27.398936738594966","stop","True","","11","4301.9765625","4302.0","90.1","1598.75","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"0378789aa838","10","short","1","42","False","128","0.0","181534.8368267","181536.6071198","78","0","78","601.721","1045.516","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:05.888027+00:00","short_payment_5","2","success","200","724.8530000215396","1770.2931000094395","32","usage.completion_tokens","29.650430983361325","stop","True","","10","4302.0","4302.0","90.0","1601.03515625","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
+"0378789aa838","11","short","1","42","False","128","0.0","181536.6120579","181538.3837374","78","0","78","602.165","1044.467","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:07.661033+00:00","short_payment_1","3","success","200","726.0343999951147","1771.6795000014827","32","usage.completion_tokens","29.680210097590443","stop","True","","10","4301.9765625","4301.9765625","90.0","1614.0390625","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"0378789aa838","12","short","1","42","False","128","0.0","181538.3887893","181540.1222875","77","0","77","600.905","1010.701","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:09.438906+00:00","short_payment_2","3","success","200","722.3730999976397","1733.4982000174932","31","usage.completion_tokens","29.682368969655712","stop","True","","10","4301.9765625","4302.0","90.0","1611.609375","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"0378789aa838","13","short","1","42","False","128","0.0","181540.1244584","181541.9101395","78","0","78","614.428","1043.663","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:11.177241+00:00","short_payment_3","3","success","200","740.3714999963995","1785.6810999801382","32","usage.completion_tokens","29.70307465149191","stop","True","","10","4302.0","4302.0","90.0","1610.578125","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"0378789aa838","14","short","1","42","False","128","0.0","181541.9126921","181543.7105099","77","0","77","628.508","1006.854","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:12.965091+00:00","short_payment_4","3","success","200","790.4531999956816","1797.8177999902982","31","usage.completion_tokens","29.79577972575964","stop","True","","10","4301.9765625","4302.0","90.1","1598.83203125","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"0378789aa838","15","short","1","42","False","128","0.0","181543.7139685","181545.477218","78","0","78","600.633","1043.152","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:14.764973+00:00","short_payment_5","3","success","200","719.7013999975752","1763.2495000143535","32","usage.completion_tokens","29.71762504409712","stop","True","","10","4302.0","4302.0","90.4","1546.02734375","2045.484375","2045.484375","exact_json_match","True","","","{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
+"0378789aa838","16","short","1","42","False","128","0.0","181545.4789699","181547.2555111","78","0","78","599.245","1041.47","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:16.531270+00:00","short_payment_1","4","success","200","734.1967000102159","1776.5412000007927","32","usage.completion_tokens","29.76561974900861","stop","True","","10","4301.9765625","4301.9765625","90.5","1527.84375","2042.359375","2042.359375","exact_json_match","True","","","{
+  ""amount"": 2500,
+  ""date"": ""2026-11-05""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 2500 rupees on 2026-11-05.",""
+"0378789aa838","17","short","1","42","False","128","0.0","181547.257307","181548.9834434","77","0","77","606.352","973.071","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:18.310042+00:00","short_payment_2","4","success","200","752.2526000102516","1726.1364000150934","31","usage.completion_tokens","30.830227187944146","stop","True","","10","4301.9765625","4302.0","90.5","1527.828125","1980.73828125","1980.73828125","exact_json_match","True","","","{
+  ""amount"": 850,
+  ""date"": ""2026-12-10""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 850 rupees on 2026-12-10.",""
+"0378789aa838","18","short","1","42","False","128","0.0","181548.985308","181550.6890745","78","0","78","581.778","1007.229","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:20.038280+00:00","short_payment_3","4","success","200","695.8786000031978","1703.766499995254","32","usage.completion_tokens","30.777509384658302","stop","True","","10","4302.0","4302.0","90.4","1536.625","1980.73828125","1980.73828125","exact_json_match","True","","","{
+  ""amount"": 1200,
+  ""date"": ""2026-11-12""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 1200 rupees on 2026-11-12.",""
+"0378789aa838","19","short","1","42","False","128","0.0","181550.6912055","181552.3951721","77","0","77","611.792","974.835","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:21.743061+00:00","short_payment_4","4","success","200","729.093699977966","1703.966599976411","31","usage.completion_tokens","30.774438751173275","stop","True","","10","4301.9765625","4302.0","90.4","1544.54296875","1980.73828125","1980.73828125","exact_json_match","True","","","{
+  ""amount"": 600,
+  ""date"": ""2026-12-15""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 600 rupees on 2026-12-15.",""
+"0378789aa838","20","short","1","42","False","128","0.0","181552.3976918","181554.1811943","78","0","78","652.544","1007.018","ggml-org/Qwen3.5-0.8B-GGUF","2026-10-30T06:40:23.449361+00:00","short_payment_5","4","success","200","775.7038999989163","1783.5025000094902","32","usage.completion_tokens","30.783958181482355","stop","True","","10","4302.0","4302.0","90.4","1540.5078125","1980.73828125","1980.73828125","exact_json_match","True","","","{
+  ""amount"": 4300,
+  ""date"": ""2026-11-20""
+}","Extract amount and payment date from the final message. Return only JSON with numeric amount and string date, using keys amount and date.
+Background:
+
+Final message: Transfer 4300 rupees on 2026-11-20.",""
